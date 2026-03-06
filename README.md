@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sweaty Man Lawn Care Website
 
-## Getting Started
+Professional website for Sweaty Man Lawn Care, a local lawn care and landscaping company serving the greater Atlanta area.
 
-First, run the development server:
+## Features
+
+- **Responsive Design**: Fully responsive across all devices
+- **Lead Form Integration**: GHL webhook integration for lead capture
+- **Service Pages**: Detailed information about all services
+- **Service Area**: Interactive map and city listings
+- **Contact Page**: Multiple ways to get in touch
+- **Click-to-Call**: All phone numbers are clickable on mobile devices
+
+## Setup
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Create a `.env.local` file in the root directory:
+```bash
+cp .env.example .env.local
+```
+
+3. Add your GHL webhook URL to `.env.local`:
+```
+NEXT_PUBLIC_GHL_WEBHOOK_URL=https://your-ghl-webhook-url-here
+```
+
+4. Add client images to `/public/images/`:
+   - `lawn-clean.jpg` - Freshly mowed green lawn
+   - `pine-straw.jpg` - Backyard with pine straw laid around trees/shrubs
+   - `landscaping-install.jpg` - Front yard bed install with dark mulch, shrubs, ornamental grasses
+
+## Development
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Build for production:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+Start production server:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+This project is configured for deployment on Vercel:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push your code to GitHub
+2. Import the repository in Vercel
+3. Add the `NEXT_PUBLIC_GHL_WEBHOOK_URL` environment variable in Vercel settings
+4. Deploy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Pages
+
+- **Homepage** (`/`) - Hero section, services preview, photo gallery, and CTA
+- **Services** (`/services`) - Detailed service descriptions
+- **About** (`/about`) - Company story and credentials
+- **Service Area** (`/service-area`) - Map and city listings
+- **Contact** (`/contact`) - Lead form and contact information
+
+## Technologies
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Next.js App Router
+
+## Business Information
+
+- **Phone**: (404) 437-9417
+- **Address**: 750 Six Flags Rd LOT 318, Austell, GA 30168
+- **Service Area**: Austell, Mableton, Marietta, Smyrna, Douglasville, and greater Atlanta
+- **Rating**: 4.5 stars / 57 Google Reviews
+- **Years in Business**: 5+
